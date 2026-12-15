@@ -35,7 +35,7 @@ The App is configured using YAML files that are customized for an organization.
 
 * https://backstage.io/docs/overview/architecture-overview[Backstage Architecture^]
 * https://backstage.io/plugins[Backstage plugin directory^]
-* https://backstage.io/docs/FAQ#technical-faq[Backstage Technical FAQs^]
+* https://backstage.io/docs/faq/technical/[Backstage Technical FAQs^]
 * https://backstage.spotify.com/learn/backstage-for-all/backstage-for-all/2-concepts/[Backstage concepts and Philosophy^]
 
 // In Backstage technical FAQs, we need to provide the link for technical FAQ instead of Overview.
